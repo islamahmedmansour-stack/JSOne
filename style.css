@@ -1,0 +1,145 @@
+* {
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+   font-family: sans-serif;
+}
+
+body {
+   background-image: url(bgOne.png);
+   background-image: url(bgOne.png);
+   background-color: #191C1A;
+   color: white;
+   font-weight: bold;
+}
+
+a {
+   text-decoration: none;
+   /* transition-duration: 0.1s; */
+}
+
+/* a:hover{
+    font-size: 20px;
+} */
+input {
+   height: 30px;
+   font-size: 20px;
+   padding-left: 10px;
+}
+
+input::-webkit-inner-spin-button {
+   appearance: none;
+}
+
+input:placeholder-shown {
+   font-size: 16px;
+   text-align: center;
+   padding-left: 0px;
+}
+
+section {
+   padding:30px;
+   background: rgba(25, 28, 26, 0.93);
+   border-radius: 16px;
+   backdrop-filter: blur(2.3px);
+   -webkit-backdrop-filter: blur(2.3px);
+   width: 95%;
+   max-width: 400px;
+   margin: 25px auto;
+   height: 200px;
+   box-shadow: 0 0px 15px 0 rgba(246, 250, 5, 0.89), 6px 0px 8px 0 rgba(246, 250, 5, 0.88);
+}
+
+section h3 {
+   margin: 15px 0px;
+}
+
+/* ================================================================================
+====================================================================================*/
+
+.three input {
+   width: 30%;
+}
+
+#subTwo {
+   margin: 0px 3%;
+}
+
+/* ================================== */
+.four {
+   height: 250px;
+}
+
+.four input {
+   width: 45%;
+   margin: 5px;
+}
+/* ================================== */
+.five{
+   display: flex;
+   justify-content: space-around;
+   align-items: center ;
+}
+.five input{
+   text-transform: uppercase ;
+   background-color: transparent ;
+   border-style: none ;
+   height: 80px;
+   width: 80px;
+   font-size: 60px;
+   font-weight: bold;
+   color: black;
+   -webkit-text-fill-color: white;
+   -webkit-text-stroke-width: 1px;
+   -webkit-text-stroke-color: black;
+   border-radius: 10px;
+   text-align: center;
+   padding-left: 0px;
+}
+#alphaResult{
+   font-size: 25px;
+}
+.five input:focus{
+   outline-style: none ;
+   caret-color: transparent;
+   background-color: rgb(244, 248, 3);
+}
+/* ================================== */
+.ten{
+   display: flex;
+   flex-direction: column;
+   justify-content: space-around;
+}
+#revWord{
+   text-transform: uppercase ;
+   background-color: transparent;
+   color: #B9911D;
+   caret-color: white;
+   border-style: none;
+   font-size: 18px;
+   font-weight: 700;
+   width: 100%;
+   height: 40px;
+   text-align: start;
+}
+#revWord:focus{
+   outline-style: none;
+}
+#revResult{
+   text-transform: uppercase;
+   width: 100%;
+   height: 60px;
+   text-align: end;
+   font-size: 18px;
+   word-wrap: break-word;
+   overflow-x: auto;
+}
+/*  ====================================== media query ================ */
+@media only screen and (max-width: 768px) {
+   section{
+      padding: 15px;
+   }
+   #alphaResult{
+      font-size: 20px;
+   }
+}
